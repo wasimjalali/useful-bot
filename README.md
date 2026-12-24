@@ -5,7 +5,7 @@ Useful Bot is the free, open-source alternative to Grok Bot. Your own AI bot on 
 One bot for writing, research, your inbox and your files. It runs on the model you already pay for,
 works in the apps you connect and asks before it touches anything you haven't allowed.
 
-**[bot.usefulbuild.com](https://bot.usefulbuild.com)** · Open source under the [AGPL-3.0](LICENSE)
+Open source under the [AGPL-3.0](LICENSE)
 
 ![Useful Bot in a chat on a Mac.](site/public/shots/chat.png)
 
